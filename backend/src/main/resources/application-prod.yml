@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/audiobook}
+    driver-class-name: org.postgresql.Driver
+    username: ${SPRING_DATASOURCE_USERNAME:audiobook}
+    password: ${SPRING_DATASOURCE_PASSWORD:changeme}
+  h2:
+    console:
+      enabled: false
+
+app:
+  seed:
+    enabled: false

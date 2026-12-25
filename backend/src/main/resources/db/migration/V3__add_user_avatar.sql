@@ -1,0 +1,2 @@
+ALTER TABLE users ADD COLUMN avatar_object_key VARCHAR(500);
+ALTER TABLE users ADD COLUMN avatar_url VARCHAR(1000);
